@@ -26,7 +26,7 @@
 
 ## Turn an idea into an app you actually use
 
-AI makes code easier to write. Apps still need somewhere to store data and files, run backend logic, and go live.
+AI makes code easier to write. Apps still need somewhere to store data and files, run backend logic, call external services, and go live.
 
 Tiana brings those pieces together. Start with a template or an existing project, then work with your coding agent to build a personal app around your own data. Focus on what the app should do; Tiana provides the cloud foundation for its code, data, and runtime.
 
@@ -40,6 +40,7 @@ Tiana brings those pieces together. Start with a template or an existing project
 | **Backend services and functions** | Run business logic that belongs on the server. |
 | **File storage** | Store the images, files, and assets your app uses. |
 | **Secrets management** | Manage credentials for external services your app calls. |
+| **Third-party services** | Call Tencent Maps, Alibaba Cloud OCR, and speech-to-text from backend functions. Access is enabled per workspace; check the console for available services and quotas. |
 
 ## Start with your coding agent
 
