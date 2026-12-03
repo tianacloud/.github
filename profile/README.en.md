@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tianacloud.com"><img src="https://raw.githubusercontent.com/tianacloud/.github/main/profile/assets/tiana-white.png" alt="Tiana" width="88" height="88"></a>
+  <a href="https://tianacloud.com"><img src="https://avatars.githubusercontent.com/u/323979827?s=200&amp;v=4" alt="Tiana" width="88" height="88"></a>
 </p>
 
 <h1 align="center">Tiana</h1>
