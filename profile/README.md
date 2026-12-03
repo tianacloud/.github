@@ -66,6 +66,8 @@ Tiana 把这些能力放在一起，让你和 Coding Agent 从模板或现有项
 
 ### SDK 与 SQLite 接入
 
+JavaScript / TypeScript 应用可使用 [**serverless-js**](https://github.com/tianacloud/serverless-js)（`@tianacloud/serverless`），通过标准 Fetch API 接入 Tiana。
+
 | 语言 | SDK | SQLite |
 | --- | --- | --- |
 | Node.js | [sdk-node](https://github.com/tianacloud/sdk-node) | [sdk-node-sqlite](https://github.com/tianacloud/sdk-node-sqlite) |

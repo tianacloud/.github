@@ -66,6 +66,8 @@ You can also start from an app template and customize it through conversation. F
 
 ### SDKs and SQLite access
 
+For JavaScript / TypeScript apps, [**serverless-js**](https://github.com/tianacloud/serverless-js) (`@tianacloud/serverless`) provides access to Tiana through the standard Fetch API.
+
 | Language | SDK | SQLite |
 | --- | --- | --- |
 | Node.js | [sdk-node](https://github.com/tianacloud/sdk-node) | [sdk-node-sqlite](https://github.com/tianacloud/sdk-node-sqlite) |
