@@ -1,8 +1,10 @@
 <p align="center">
-  <a href="https://tianacloud.com"><img src="./assets/tiana.png" alt="Tiana" width="88" height="88"></a>
+  <a href="https://tianacloud.com"><img src="https://raw.githubusercontent.com/tianacloud/.github/main/profile/assets/tiana-white.png" alt="Tiana" width="88" height="88"></a>
 </p>
 
 <h1 align="center">Tiana</h1>
+
+<p align="center"><strong>Website: <a href="https://tianacloud.com">https://tianacloud.com</a></strong></p>
 
 <p align="center">
   <strong>Cloud for AI Coding</strong><br>
@@ -61,8 +63,6 @@ You can also start from an app template and customize it through conversation. F
 | [**agent-skills**](https://github.com/tianacloud/agent-skills) | Coding-agent workflows for accounts, instances, SQLite, Git, backends, secrets, and web apps. |
 | [**cli**](https://github.com/tianacloud/cli) | Sign in, manage resources, work with databases and Git, and publish web apps. |
 | [**dsh-tiana**](https://github.com/tianacloud/dsh-tiana) | A DeepSeek Harness plugin for customizing templates and deploying existing projects. |
-| [**template-apps**](https://github.com/tianacloud/template-apps) | App templates and examples to start from. |
-| [**drizzle-adapter**](https://github.com/tianacloud/drizzle-adapter) | A Drizzle ORM adapter for Tiana SQLite. |
 
 ### SDKs and SQLite access
 

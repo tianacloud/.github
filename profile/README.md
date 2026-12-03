@@ -1,8 +1,10 @@
 <p align="center">
-  <a href="https://tianacloud.com"><img src="./assets/tiana.png" alt="Tiana" width="88" height="88"></a>
+  <a href="https://tianacloud.com"><img src="https://raw.githubusercontent.com/tianacloud/.github/main/profile/assets/tiana-white.png" alt="Tiana" width="88" height="88"></a>
 </p>
 
 <h1 align="center">Tiana</h1>
+
+<p align="center"><strong>官网：<a href="https://tianacloud.com">https://tianacloud.com</a></strong></p>
 
 <p align="center">
   <strong>为个人应用而生的云底座</strong><br>
@@ -61,8 +63,6 @@ Tiana 把这些能力放在一起，让你和 Coding Agent 从模板或现有项
 | [**agent-skills**](https://github.com/tianacloud/agent-skills) | 为 Coding Agent 提供账号、实例、SQLite、Git、后端、密钥和 Web 应用工作流。 |
 | [**cli**](https://github.com/tianacloud/cli) | 登录、管理资源、操作数据库与 Git，以及发布 Web 应用的命令行工具。 |
 | [**dsh-tiana**](https://github.com/tianacloud/dsh-tiana) | DeepSeek Harness 插件：从模板定制应用，或部署已有项目。 |
-| [**template-apps**](https://github.com/tianacloud/template-apps) | 应用模板与示例，作为个人项目的起点。 |
-| [**drizzle-adapter**](https://github.com/tianacloud/drizzle-adapter) | Tiana SQLite 的 Drizzle ORM 适配器。 |
 
 ### SDK 与 SQLite 接入
 
